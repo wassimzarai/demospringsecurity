@@ -31,22 +31,22 @@ public class IAuthServiceImp implements IAuthService {
 
         // 1. Valider email
         if (req.email() == null || req.email().isBlank()) {
-            throw new IllegalArgumentException("Email required");
+            throw new IllegalArgumentException("L'email est obligatoire");
         }
 
         // 2. Valider password
         if (req.password() == null || req.password().length() < 6) {
-            throw new IllegalArgumentException("Password must contain at least 6 characters");
+            throw new IllegalArgumentException("Le mot de passe doit contenir au moins 6 caractères");
         }
 
         // 3. Valider role
         if (req.role() == null) {
-            throw new IllegalArgumentException("Role required");
+            throw new IllegalArgumentException("Le rôle est obligatoire");
         }
 
         // 4. Vérifier email unique
         if (userRepository.findByEmail(req.email()).isPresent()) {
-            throw new IllegalArgumentException("Email already used");
+            throw new IllegalArgumentException("Cet email est déjà utilisé");
         }
 
         // 5. Créer et sauvegarder l'utilisateur

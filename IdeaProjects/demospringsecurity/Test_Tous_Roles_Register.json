@@ -1,0 +1,250 @@
+{
+	"info": {
+		"_postman_id": "test-all-roles-register",
+		"name": "Test Register Tous Les Rôles",
+		"description": "Collection pour tester l'inscription de tous les rôles disponibles",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "1. Register ADMIN",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fullName\": \"Admin Principal\",\n    \"email\": \"admin@medicare-ai.tn\",\n    \"password\": \"Admin123!\",\n    \"role\": \"ADMIN\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/springsecurity/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"springsecurity",
+						"auth",
+						"register"
+					]
+				},
+				"description": "Créer un utilisateur avec le rôle ADMIN"
+			}
+		},
+		{
+			"name": "2. Register DOCTOR",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fullName\": \"Dr Mohamed Ben Ali\",\n    \"email\": \"doctor@medicare-ai.tn\",\n    \"password\": \"Doctor123!\",\n    \"role\": \"DOCTOR\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/springsecurity/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"springsecurity",
+						"auth",
+						"register"
+					]
+				},
+				"description": "Créer un utilisateur avec le rôle DOCTOR"
+			}
+		},
+		{
+			"name": "3. Register CLINIC",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fullName\": \"Clinic El Manar\",\n    \"email\": \"clinic@medicare-ai.tn\",\n    \"password\": \"Clinic123!\",\n    \"role\": \"CLINIC\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/springsecurity/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"springsecurity",
+						"auth",
+						"register"
+					]
+				},
+				"description": "Créer un utilisateur avec le rôle CLINIC"
+			}
+		},
+		{
+			"name": "4. Register PHARMACIST",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fullName\": \"Pharmacie Centrale\",\n    \"email\": \"pharmacist@medicare-ai.tn\",\n    \"password\": \"Pharmacist123!\",\n    \"role\": \"PHARMACIST\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/springsecurity/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"springsecurity",
+						"auth",
+						"register"
+					]
+				},
+				"description": "Créer un utilisateur avec le rôle PHARMACIST"
+			}
+		},
+		{
+			"name": "5. Register LABORATORY",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fullName\": \"Laboratoire Analyse Plus\",\n    \"email\": \"laboratory@medicare-ai.tn\",\n    \"password\": \"Laboratory123!\",\n    \"role\": \"LABORATORY\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/springsecurity/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"springsecurity",
+						"auth",
+						"register"
+					]
+				},
+				"description": "Créer un utilisateur avec le rôle LABORATORY"
+			}
+		},
+		{
+			"name": "6. Register NUTRITIONIST",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fullName\": \"Nutritioniste Sarah\",\n    \"email\": \"nutritionist@medicare-ai.tn\",\n    \"password\": \"Nutritionist123!\",\n    \"role\": \"NUTRITIONIST\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/springsecurity/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"springsecurity",
+						"auth",
+						"register"
+					]
+				},
+				"description": "Créer un utilisateur avec le rôle NUTRITIONIST"
+			}
+		},
+		{
+			"name": "7. Register VISITOR",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fullName\": \"Visiteur Simple\",\n    \"email\": \"visitor@medicare-ai.tn\",\n    \"password\": \"Visitor123!\",\n    \"role\": \"VISITOR\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/springsecurity/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"springsecurity",
+						"auth",
+						"register"
+					]
+				},
+				"description": "Créer un utilisateur avec le rôle VISITOR"
+			}
+		},
+		{
+			"name": "8. Register HOME_CARE_PROVIDER",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fullName\": \"Soins à Domicile Service\",\n    \"email\": \"homecare@medicare-ai.tn\",\n    \"password\": \"Homecare123!\",\n    \"role\": \"HOME_CARE_PROVIDER\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/springsecurity/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"springsecurity",
+						"auth",
+						"register"
+					]
+				},
+				"description": "Créer un utilisateur avec le rôle HOME_CARE_PROVIDER"
+			}
+		}
+	]
+}
